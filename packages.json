@@ -22,9 +22,5 @@
   {
     "package": "energypal",
     "url": "https://github.com/optimal2050/energypal"
-  },
-  {
-    "package": "timeslices",
-    "url": "https://github.com/optimal2050/timeslices"
   }
 ]
