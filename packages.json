@@ -1,7 +1,15 @@
 [
   {
+    "package": "glpsol",
+    "url": "https://github.com/optimal2050/glpsol"
+  },
+  {
     "package": "multimod",
     "url": "https://github.com/optimal2050/multimod"
+  },
+  {
+    "package": "nestedscales",
+    "url": "https://github.com/optimal2050/nestedscales"
   },
   {
     "package": "timescales",
@@ -10,6 +18,10 @@
   {
     "package": "geoscales",
     "url": "https://github.com/optimal2050/geoscales"
+  },
+  {
+    "package": "energypal",
+    "url": "https://github.com/optimal2050/energypal"
   },
   {
     "package": "timeslices",
