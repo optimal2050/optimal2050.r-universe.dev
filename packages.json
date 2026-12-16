@@ -1,0 +1,18 @@
+[
+  {
+    "package": "multimod",
+    "url": "https://github.com/optimal2050/multimod"
+  },
+  {
+    "package": "timescales",
+    "url": "https://github.com/optimal2050/timescales"
+  },
+  {
+    "package": "geoscales",
+    "url": "https://github.com/optimal2050/geoscales"
+  },
+  {
+    "package": "timeslices",
+    "url": "https://github.com/optimal2050/timeslices"
+  }
+]
